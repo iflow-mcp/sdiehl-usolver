@@ -44,16 +44,7 @@ from usolver_mcp.solvers.z3_solver import solve_problem
 app = FastMCP(
     name="usolver",
     version="0.1.0",
-    description="A best-effort universal solver interface for MCP",
-    dependencies=[
-        "z3-solver>=4.14.1.0",
-        "pydantic>=2.0.0",
-        "returns>=0.20.0",
-        "fastmcp>=0.1.0",
-        "cvxpy>=1.6.0",
-        "ortools<9.12.0",
-        "highspy>=1.7.0",
-    ],
+    instructions="A best-effort universal solver interface for MCP",
 )
 
 

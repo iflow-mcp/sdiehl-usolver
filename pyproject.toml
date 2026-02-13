@@ -1,5 +1,5 @@
 [project]
-name = "usolver_mcp"
+name = "iflow-mcp_sdiehl-usolver"
 version = "0.1.0"
 description = "A best effort universal solver interface for MCP"
 author="Stephen Diehl"
